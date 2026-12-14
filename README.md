@@ -34,3 +34,21 @@ A lightweight CRM for Cisco hardware brokers, IT hardware resellers, and network
 ## Project Status
 
 Active Development
+## Target Users
+
+- Cisco Brokers
+- Network Hardware Resellers
+- Refurbished IT Equipment Suppliers
+- Data Center Hardware Traders
+
+## Roadmap
+
+- Customer Database Import
+- Email Campaign Tracking
+- Bounce Management
+- Lead Scoring
+- Follow-Up Automation
+
+## License
+
+MIT
