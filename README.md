@@ -52,3 +52,12 @@ Active Development
 ## License
 
 MIT
+## Repository Structure
+
+- customers.csv
+- outreach-log.csv
+- active-leads.csv
+
+## Purpose
+
+This project is used to manage customer outreach activities for network hardware resellers and Cisco equipment brokers.
